@@ -530,6 +530,7 @@ for(int i = 1; i < weight.size(); i++) { // 遍历物品
 #### 使用说明
 - 输入 ：一段新闻文本。
 - 输出 ：只输出新闻文本所属的种类，不需要额外解释。
+- [CCHub](https://github.com/Moresl/cchub) - A desktop control panel for the Claude Code / Codex / Gemini CLI ecosystem. Manage MCP servers, config profiles, agent skills, CLAUDE.md, hooks, and workflow templates from a single Tauri app (Windows / macOS / Linux).
 ```
 
 ## 10 角色扮演（自定义人设）
