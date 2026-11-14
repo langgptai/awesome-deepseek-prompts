@@ -15,6 +15,11 @@ DeepSeek 提示词精选：DeepSeek-V4 思考模式提示技巧、官方提示�
 
 ## DeepSeek-V4 提示指南（2026）
 
+> **2026-11 更新**
+> - `deepseek-flash` 现由 **DeepSeek-V4.1-Flash-1017**（10 月 17 日）提供，旧名 `deepseek-v4-flash` / `deepseek-v4-flash-vision-exp` 已下线（[DeepSeek API 文档](https://api-docs.deepseek.com/)）。
+> - 11 月 13 日 DeepSeek App 的能力开放到 API：联网搜索、深度思考搜索、文件输入（PDF / Office / 图片）、URL 读取与安全检查，可在 Messages、Responses、Chat Completions 三套接口中使用；Search、Fetch、OCR、ASR、TTS 另有独立 API（[官方公告](https://api-docs.deepseek.com/news/news261113)）。
+> - **对写提示词的影响**：需要最新信息时，开启 `deepseek_web_search` / `deepseek_read_url` 工具，而不是把网页全文粘进提示词——工具调用与上下文拼装由服务端完成；面向公众的应用必须开启安全检查。参考实现：[deepseek-ai/chat-demo](https://github.com/deepseek-ai/chat-demo)。
+
 DeepSeek-V4（2026 年 4 月预览、8 月 GA）分 **V4-Pro**（1.6T / 49B 激活）与 **V4-Flash**（284B / 13B 激活），1M 上下文，开放权重（MIT），默认开启**思考模式**并支持 `low / high / max` 三档推理强度。思考模型的提示写法与传统对话模型不同：**说清楚"要什么"，不要教它"怎么想"**。
 
 ### 先选对模式与强度
